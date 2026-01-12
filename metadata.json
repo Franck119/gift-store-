@@ -1,0 +1,7 @@
+{
+  "name": "The Surprise Gifts - Clone",
+  "description": "A high-end, premium gift service platform clone featuring personalized gift recommendations, elegant UI, and an AI-powered gift assistant.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
